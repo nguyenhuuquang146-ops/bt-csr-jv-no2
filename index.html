@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư Viện Ảnh Tương Tác</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Thư Viện Ảnh Tương Tác Hà Nội</h1>
+  </header>
+
+  <main>
+    <div id="image">Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.</div>
+
+    <div class="thumbnails">
+      <img
+        class="preview"
+        src="https://vietnamdecouverte.com/pic/blog/images/thap-rua-ho-guom-5_1691857514.jpg"
+        alt="Tháp Rùa cổ kính soi bóng trên mặt nước xanh biếc của Hồ Hoàn Kiếm"
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+      >
+
+      <img
+        class="preview"
+        src="https://cdn.justfly.vn/1200x630/media/31/25/3cb5-7e06-47df-9d0a-b657cfa34114.jpg"
+        alt="Kiến trúc cổng cổ mái ngói cong truyền thống tại Văn Miếu Quốc Tử Giám"
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+      >
+
+      <img
+        class="preview"
+        src="https://statics.vinpearl.com/pho-bo-ha-noi-7_1688008286.jpg"
+        alt="Tô phở bò Hà Nội nóng hổi với thịt bò thái lát và hành lá xanh tươi"
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+      >
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dự án Thư viện ảnh tương tác JavaScript.</p>
+  </footer>
+</body>
+</html>
